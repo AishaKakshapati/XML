@@ -1,0 +1,48 @@
+﻿<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q14.xsl"?>
+<catalog>
+  <book id="bk101">
+    <author>Matthew Gambardella</author>
+    <title>XML Developer's Guide</title>
+    <genre>Computer</genre>
+    <price>44.95</price>
+    <publish_date>2000-10-01</publish_date>
+    <description>An in-depth look at creating applications with XML.</description>
+  </book>
+
+  <book id="bk102">
+    <author>Amelia Rogers</author>
+    <title>The AI Chronicles</title>
+    <genre>Science Fiction</genre>
+    <price>18.99</price>
+    <publish_date>2023-04-12</publish_date>
+    <description>A gripping journey into the future of artificial intelligence and humanity's role in it.</description>
+  </book>
+
+  <book id="bk103">
+    <author>David Wellington</author>
+    <title>The Mountain's Secret</title>
+    <genre>Thriller</genre>
+    <price>22.50</price>
+    <publish_date>2022-07-08</publish_date>
+    <description>An ex-soldier uncovers a hidden government facility deep within the Rockies.</description>
+  </book>
+
+  <book id="bk104">
+    <author>Sophia Mendes</author>
+    <title>Through the Time Portal</title>
+    <genre>Adventure</genre>
+    <price>17.75</price>
+    <publish_date>2021-11-20</publish_date>
+    <description>Two teens accidentally activate a time machine and must survive ancient Rome.</description>
+  </book>
+
+  <book id="bk105">
+    <author>Liam Carter</author>
+    <title>Echoes of the Past</title>
+    <genre>Historical Fiction</genre>
+    <price>14.30</price>
+    <publish_date>2020-05-03</publish_date>
+    <description>In war-torn France, a hidden diary reveals the untold stories of a forgotten hero.</description>
+  </book>
+</catalog>

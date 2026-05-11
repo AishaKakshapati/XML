@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<University xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q6.xsd">
+    <School>
+        <School_Id>101</School_Id>
+        <Name>Patan Multiple Campus</Name>
+        <Location>PatanDhoka, Lalitpur</Location>
+        
+        <Staff>
+            <Staff_Id>S1</Staff_Id>
+            <Name>Riya Sharma</Name>
+            <Title>Teaching Assistant</Title>
+            <Category>Academic</Category>
+            <Address>
+                <Street>12c Avenue</Street>
+                <Suburb>Bhaktapur</Suburb>
+                <Postcode>76969</Postcode>
+            </Address>
+            <Address>
+                <Street>Black Road</Street>
+                <Suburb>Lalitpur</Suburb>
+                <Postcode>091023</Postcode>
+            </Address>
+        </Staff>
+        
+        <Staff>
+            <Staff_Id>S2</Staff_Id>
+          <Name>John Smith</Name>
+            <Title>Administrator</Title>
+            <Category>General</Category>
+            <Address>
+                <Street>Kalo khola-32</Street>
+                <Suburb>Kathmandu</Suburb>
+                <Postcode>12332</Postcode>
+            </Address>
+        </Staff>
+        
+        <Subjects>
+            <SubjectCode> CAAA120</SubjectCode>
+            <Name>DSA</Name>
+            <Description>Study of algorithm</Description>
+            <Capacity>130</Capacity>
+            <TaughtBy>S1</TaughtBy>
+        </Subjects>
+        <Subjects>
+            <SubjectCode>NNN21</SubjectCode>
+            <Name>Business</Name>
+            <Description>How to do Business</Description>
+            <Capacity>40</Capacity>
+            <TaughtBy>S2</TaughtBy>
+        </Subjects>
+    </School>
+</University>

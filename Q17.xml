@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<sales xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q17.xsd">
+  <salesman title="Senior Sales Executive">
+    <name>
+      <first>John</first>
+      <middle>A</middle>
+      <last>Doe</last>
+    </name>
+    
+    <phone type="personal">9876543210</phone>
+    <area>Kathmandu</area>
+    
+    <records>
+      <record>
+        <product>
+          <sku>ABC123</sku>
+          <product_name>Pen</product_name>
+        </product>
+        
+        <quantity>50</quantity>
+        <price currency="npr">100</price>
+        <date type="bs">2082-05-23</date>
+      </record>
+      
+      <record>
+        <product>
+          <sku>XYZ789</sku>
+          <product_name>Notebook</product_name>
+        </product>
+        
+        <quantity>30</quantity>
+        <price currency="usd">5</price>
+        <date type="ad">2025-02-10</date>
+      </record>
+    </records>
+    
+  </salesman>
+</sales>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="Q8.css"?>
+<oceans>
+  <arctic>
+    <name>Arctic</name>
+    <area>Area: 13,000 million km²</area>
+    <meanDepth>Mean depth: 1,200 m</meanDepth>
+  </arctic>
+  
+  <atlantic>
+    <name>Atlantic</name>
+    <area>Area: 87,000 million km²</area>
+    <meanDepth>Mean depth: 3,900 m</meanDepth>
+  </atlantic>
+  
+  <pacific>
+    <name>Pacific</name>
+    <area>Area: 180,000 million km²</area>
+    <meanDepth>Mean depth: 4,000 m</meanDepth>
+  </pacific>
+  
+  <indian>
+    <name>Indian</name>
+    <area>Area: 75,000 million km²</area>
+    <meanDepth>Mean depth: 3,900 m</meanDepth>
+  </indian>
+  
+  <southern>
+    <name>Southern</name>
+    <area>Area: 13,000 million km²</area>
+    <meanDepth>Mean depth: 4,500 m</meanDepth>
+  </southern>
+</oceans>

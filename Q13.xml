@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hospital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q13.xsd">
+    <Patient>
+        <Name>
+            <FirstName>Ling</FirstName>
+            <MiddleName>Chara</MiddleName>
+            <LastName>Sherpa</LastName>
+        </Name>
+        <PatientNumber>69691</PatientNumber>
+        <DoctorName>Dr.  Chopper Stha</DoctorName>
+        <Diseases>
+            <disease>Maleria</disease>
+            <disease>Tuberclosis</disease>
+        </Diseases>
+        <ConsultationCharge>4999</ConsultationCharge>
+        <LabTests>
+            <Test>X-Ray</Test>
+            <Test>Blood Test</Test>
+        </LabTests>
+    </Patient>
+</Hospital>

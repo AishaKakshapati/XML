@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q4.xsd">
+ <book isbn="9780545582926">
+    <title>Harry Potter and the Chamber of Secrets</title>
+    <author title="Mr">
+      <name>
+        <firstname>J.K.</firstname>
+        <middlename></middlename>
+        <lastname>Rowling</lastname>
+      </name>
+      <phone>9800000001</phone>
+      <email>jkrowling@example.com</email>
+    </author>
+    <page_no>341</page_no>
+    <price currency="USD">8.99</price>
+  </book>
+
+  <book isbn="9780261102385">
+    <title>The Lord of the Rings</title>
+    <author title="Mr">
+      <name>
+        <firstname>J.R.R.</firstname>
+        <middlename></middlename>
+        <lastname>Tolkien</lastname>
+      </name>
+      <phone>9800000002</phone>
+      <email>tolkien@example.com</email>
+    </author>
+    <page_no>1178</page_no>
+    <price currency="USD">22.50</price>
+    </book>
+</books>

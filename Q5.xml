@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q5.xsd">
+    <student rollno="04">
+        <name>
+            <firstname>Aayusha</firstname>
+            <lastname>Kakshapati</lastname>
+        </name>
+        <email>aisha312@gmail.com</email>
+        <phone>9863544922</phone>
+        <address type="permanent">Chautara</address>
+        <address type="temporary">Kathmandu</address>
+        <dob type="BS">2060-05-19</dob>
+    </student>
+</students>

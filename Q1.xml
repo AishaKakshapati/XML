@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE books SYSTEM "file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q2.dtd">
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q2.xsd">
+<book bookid="101">
+    <title>Harry Potter and the Sorcerer's Stone</title>
+    <author>J.K. Rowling</author>
+    <isbn>9780439708180</isbn>
+    <publisher>Scholastic Inc.</publisher>
+    <edition>1</edition>
+    <price>29.99</price>
+  </book>
+</books>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q9.xsl"?>
+<topics>
+    <section name="Algo">
+        <item color="green">Greedy Algo</item>
+        <item color="purple">Randomised Algo</item>
+        <item color="blue">Searching Algo</item>
+        <item color="orange">Sorting Algo</item>
+    </section>
+    <section name="Data Structures">
+        <item>Array</item>
+        <item>Stack</item>
+        <item color="blue">Queue</item>
+        <item color="orange">Linked List</item>
+    </section>
+    <section name="Web Technology">
+        <item>HTML</item>
+        <item>CSS</item>
+        <item color="blue">Java Script</item>
+        <item color="orange">Php</item>
+    </section>
+    <section name="Languages">
+        <item>C/C++</item>
+        <item>Java</item>
+        <item color="blue">Python</item>
+        <item color="red">Ruby</item>
+    </section>
+    <section name="DBMS">
+        <item>Basics</item>
+        <item color="red">ER Diagram</item>
+        <item color="blue">Normalization</item>
+        <item color="orange">Transaction Concepts</item>
+    </section>
+</topics>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE movies SYSTEM "file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q7.dtd">
+<movies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q7.xsd">
+ <Movie id="MV1">
+        <title>Interstellar</title>
+        <year>2014</year>
+        <_director name="Christopher Nolan">Christopher Nolan</_director>
+        <comment lang="en">A breathtaking journey through space and time.</comment>
+        <newcomment>Visually spectacular with a powerful emotional core.</newcomment>
+    </Movie>
+    
+    <Movie id="MV2">
+        <title>Inception</title>
+        <year>2010</year>
+        <_director name="Christopher Nolan">Christopher Nolan</_director>
+        <comment lang="en">A mind-bending exploration of dreams within dreams.</comment>
+        <newcomment>Thrilling, intelligent, and brilliantly crafted.</newcomment>
+    </Movie>
+</movies>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<songs>
+  <song>
+    <name>Duniya</name>
+    <singer>Arjit Singh</singer>
+    <composer>Pearl Jam</composer>
+    <length>3:17</length>
+  </song>
+  <song>
+    <name>Rather Lie</name>
+    <singer>Playboi Carti</singer>
+    <composer>Playboi Carti</composer>
+    <length>2:59</length>
+  </song>
+  <song>
+    <name>Base</name>
+    <singer>JPT Rockerz</singer>
+    <composer>JPT Rockerz</composer>
+    <length>4:12</length>
+  </song>
+  <song>
+    <name>Bachau</name>
+    <singer>Albatross</singer>
+    <composer>Albatross</composer>
+    <length>5:01</length>
+  </song>
+</songs>

@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+<!-- maxprice -->
+  <xs:simpleType name="maxprice">
+    <xs:restriction base="xs:decimal">
+      <xs:maxInclusive value="600"/>
+    </xs:restriction>
+  </xs:simpleType>
+  
+  <!--root element-->
+  <xs:element name="books">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="book" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <!-- Book Title -->
+              <xs:element name="title" type="xs:string"/>
+
+              <!-- Author -->
+              <xs:element name="author">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="name">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="firstname" type="xs:string"/>
+                          <xs:element name="middlename" type="xs:string" minOccurs="0"/>
+                          <xs:element name="lastname" type="xs:string"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="phone" type="xs:string"/>
+                    <xs:element name="email" type="xs:string"/>
+                  </xs:sequence>
+
+                  <!--Author Title -->
+                  <xs:attribute name="title" default="Mr">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:enumeration value="Mr"/>
+                        <xs:enumeration value="Ms"/>
+                        <xs:enumeration value="Mrs"/>
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:attribute>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- Page Number -->
+              <xs:element name="page_no" type="xs:string"/>
+
+              <!-- Price Element with Currency Attribute and Max Value 600 -->
+              <xs:element name="price">
+                <xs:complexType>
+                  <xs:simpleContent>
+                    <xs:extension base="maxprice">
+                      <xs:attribute name="currency" use="required">
+                        <xs:simpleType>
+                          <xs:restriction base="xs:string">
+                            <xs:enumeration value="USD"/>
+                            <xs:enumeration value="NPR"/>
+                            <xs:enumeration value="INR"/>
+                          </xs:restriction>
+                        </xs:simpleType>
+                      </xs:attribute>
+                    </xs:extension>
+                  </xs:simpleContent>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+
+            <!-- ISBN Attribute -->
+            <xs:attribute name="isbn" type="xs:string"/>
+
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

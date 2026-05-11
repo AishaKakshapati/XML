@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="file:/C:/Users/Aisha/OneDrive/Desktop/xml/Q16.xsl"?>
+<products>
+  <product>
+    <productname>Shirt</productname>
+    <category>Clothes</category>
+    <price>2500</price>
+    <quantity>15</quantity>
+  </product>
+  
+  <product>
+    <productname>Sweatshirt</productname>
+    <category>Clothes</category>
+    <price>3500</price>
+    <quantity>6</quantity>
+  </product>
+  
+  <product>
+    <productname>Jacket</productname>
+    <category>Fashion</category>
+    <price>5000</price>
+    <quantity>13</quantity>
+  </product>
+  
+</products>
